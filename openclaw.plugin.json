@@ -2,6 +2,21 @@
   "id": "vcr-am",
   "name": "VCR.AM",
   "description": "Armenian fiscal receipts: issue sales, refunds and prepayments, check receipts and X/Z reports through your VCR.AM account.",
+  "categories": [
+    "finance-payments"
+  ],
+  "activation": {
+    "onStartup": false
+  },
+  "reload": {
+    "turnHandover": true
+  },
+  "uiCapabilities": [],
+  "recommendedPrompts": [
+    "Which businesses and cash registers can I reach?",
+    "Show today's X report for my cash register.",
+    "List the receipts issued today."
+  ],
   "configSchema": {
     "type": "object",
     "additionalProperties": false

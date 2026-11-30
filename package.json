@@ -14,6 +14,7 @@
     "index.js",
     "openclaw.plugin.json",
     "assets/icon.png",
+    "assets/activity.svg",
     "README.md",
     "LICENSE"
   ],
