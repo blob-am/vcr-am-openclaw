@@ -1,0 +1,36 @@
+{
+  "name": "@blob-solutions/openclaw-vcr-am",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin that connects the VCR.AM MCP server: Armenian fiscal receipts from your agent.",
+  "type": "module",
+  "license": "ISC",
+  "author": "Alex Kraiz",
+  "homepage": "https://vcr.am/p/ai-assistant#openclaw",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blob-am/vcr-am-openclaw.git"
+  },
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "assets/icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.11.12"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.11.12",
+      "minGatewayVersion": "2026.11.12"
+    },
+    "build": {
+      "openclawVersion": "2026.11.12",
+      "pluginSdkVersion": "2026.11.12"
+    }
+  }
+}

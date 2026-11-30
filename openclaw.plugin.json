@@ -1,0 +1,16 @@
+{
+  "id": "vcr-am",
+  "name": "VCR.AM",
+  "description": "Armenian fiscal receipts: issue sales, refunds and prepayments, check receipts and X/Z reports through your VCR.AM account.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  },
+  "mcpServers": {
+    "vcr": {
+      "url": "https://vcr.am/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth"
+    }
+  }
+}
